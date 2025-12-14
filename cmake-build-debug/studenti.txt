@@ -1,0 +1,3 @@
+Popescu,Ion,Informatica,2,9.35,6060602245091
+Ionescu,Andreea,Matematica,3,8.75,5050230345082
+Georgescu,Paul,Fizica,1,7.40,6050402246753

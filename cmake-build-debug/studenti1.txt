@@ -1,0 +1,4 @@
+Popescu,Ion,Informatica,1,9.50,6060602245091
+Ionescu,Maria,Automatica,2,8.20,2980312345678
+Georgescu,Vlad,Calculatoare,3,7.50,5011218765432
+Dumitrescu,Ana,Fizica,1,9.00,6040201122334

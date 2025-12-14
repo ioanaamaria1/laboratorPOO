@@ -1,0 +1,4 @@
+Ionescu,Maria,Automatica,2,8.20,2980312345678
+Mihai,Andrei,Electronica,1,6.00,5010509876543
+Dumitrescu,Ana,Fizica,1,9.00,6040201122334
+Popa,Elena,Matematica,3,8.70,2981223456789
